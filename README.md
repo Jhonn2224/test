@@ -21,10 +21,10 @@ Exemplo de orientação a objetos com a classe `Car`, usando campos privados (`#
 
 ## Como executar
 Calculadora de terminal:
-`python calculadora.py`
+`python calculator.py`
 
 Calculadora gráfica:
-`python calculadora_tkinter.py`
+`python calculator_tkinter.py`
 
 Projeto dos carros:
 Abra o arquivo `car.html` no navegador e veja a saída no console (F12).
